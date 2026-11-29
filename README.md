@@ -183,7 +183,7 @@ Ask me anything here: [https://github.com/sarang-cmd/sarang-cmd/issues](https://
 
 <p align="center">
   <img
-    src="https://github-stats-extended.vercel.app/api?username=sarang-cmd&show_icons=true&theme=dark&hide_border=true&cache_seconds=60"
+    src="https://github-stats-extended.vercel.app/api?username=sarang-cmd&show_icons=true&theme=dark&hide_border=true&cache_seconds=60&show=prs_reviewed"
     alt="Sarang's GitHub stats"
     width="54%"
   />

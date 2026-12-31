@@ -1,0 +1,33 @@
+name: Feature request
+description: Suggest an improvement to the profile README or this repository.
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome. New projects, screenshots and links must be real and public. Please read RULES.md first.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What do you want to change?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else?
+      description: Links, examples or screenshots.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: I read RULES.md and this idea follows it.
+          required: true

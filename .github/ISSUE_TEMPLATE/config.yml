@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Sarang's GitHub profile
+    url: https://github.com/sarang-cmd
+    about: Projects, repositories and activity.
+  - name: Security policy
+    url: https://github.com/sarang-cmd/sarang-cmd/security/policy
+    about: Read this before you report a security issue.

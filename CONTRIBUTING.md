@@ -9,6 +9,18 @@ Thanks for helping improve this repo. It holds Sarang's GitHub profile README, t
 - Suggest a rewrite of a section. Open an issue first so we can agree on the direction.
 - Add or replace a screenshot. Use a real capture of the live project, not a mockup.
 
+## Screenshots
+
+The `Refresh screenshots` workflow recaptures the project screenshots. Run it from the Actions tab, or run the script locally:
+
+```bash
+npm install --no-save --no-package-lock playwright sharp
+npx playwright install chromium
+node scripts/refresh_screenshots.mjs
+```
+
+Screenshots that already exist in a project repo are downloaded from that repo. Postbox is captured from its live site. The live Study With Sarang page opens a welcome tour on a first visit, so its screenshot comes from its repo.
+
 ## Before you open a pull request
 
 1. Read [RULES.md](RULES.md). It explains the content rules, including the no dash rule.

@@ -13,6 +13,7 @@ Nothing yet.
 - Real screenshots of LM Subs, Postbox, Sarang.md and Study With Sarang in `docs/screenshots/`.
 - Repository docs: `CONTRIBUTING.md`, `RULES.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, `ROADMAP.md`, `CITATION.cff`, `AUTHORS.md` and `LICENSE`.
 - Issue templates, a pull request template, a code owner file and the `Checks` workflow.
+- A manual `Refresh screenshots` workflow and `scripts/refresh_screenshots.mjs` to recapture the project screenshots.
 - `scripts/check_repo.py` to check relative links and block em dashes and en dashes.
 
 ### Changed
